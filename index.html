@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra novidades, vídeos e conteúdos sobre games no Meu Blog de Jogos. Explore a galeria e participe das conversas.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07111f">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Meu Blog de Jogos">
+  <meta property="og:description" content="Novidades, vídeos e conteúdos sobre games para quem gosta de jogar e compartilhar experiências.">
+  <title>Meu Blog de Jogos | Novidades e conteúdo sobre games</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Meu Blog de Jogos",
+      "description": "Novidades, vídeos e conteúdos sobre games.",
+      "inLanguage": "pt-BR"
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+</head>
+<body>
+  <header>
+    <h1>Meu Blog de Jogos</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bem-vindo ao universo dos games</h2>
+      <p>Encontre novidades, vídeos e conteúdos para acompanhar o mundo dos games, descobrir novos títulos e compartilhar sua experiência com outros jogadores.</p>
+    </section>
+
+    <section id="catalogo">
+      <h2>Galeria</h2>
+      <div class="carrossel">
+        <div class="carrossel-item active">
+          <img src="IMAGEMS/game-zone.jpg" alt="Ambiente inspirado em games com videogame e acessórios">
+        </div>
+        <div class="carrossel-item">
+          <video controls aria-label="Vídeo sobre jogos">
+            <source src="IMAGEMS/Video-Games.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="carrossel-item">
+          <video controls aria-label="Vídeo de gameplay">
+            <source src="IMAGEMS/Video1.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <div class="carrossel-controles" aria-label="Controles do carrossel">
+        <button id="prevBtn" type="button" aria-label="Mostrar item anterior">Anterior</button>
+        <button id="nextBtn" type="button" aria-label="Mostrar próximo item">Próximo</button>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>Sobre o blog</h2>
+      <p>O Meu Blog de Jogos reúne conteúdo para quem gosta de videogames, acompanham lançamentos e quer trocar ideias sobre experiências, personagens e tendências do setor.</p>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Quer sugerir um tema, compartilhar uma indicação ou enviar uma dúvida? Use os comentários abaixo para participar da conversa.</p>
+    </section>
+
+    <article>
+      <h2>Como escolher seu próximo jogo</h2>
+      <p>Antes de escolher um novo jogo, considere seu estilo favorito, o tempo disponível para jogar, o gênero desejado e as recomendações da comunidade. Experimente conteúdos e vídeos para entender melhor a proposta antes de começar.</p>
+      <button class="like-btn" type="button">Curtir</button> <span class="likes-count">0</span>
+      <form class="comentarios">
+        <label class="visually-hidden" for="commentInput">Seu comentário</label>
+        <input id="commentInput" type="text" class="comentario-input" placeholder="Deixe seu comentário..." maxlength="1000" required>
+        <button class="comentar-btn" type="submit">Comentar</button>
+        <p class="comentarios-status" role="status" aria-live="polite"></p>
+        <ul class="lista-comentarios"></ul>
+      </form>
+    </article>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Meu Blog de Jogos. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
