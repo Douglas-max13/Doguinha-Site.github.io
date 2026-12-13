@@ -42,6 +42,13 @@ article {
   box-shadow: var(--shadow-card);
 }
 
+.pagina-sobre {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+
 /* Carrossel */
 .carrossel {
   display: flex;
