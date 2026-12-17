@@ -3,94 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Descubra novidades, vídeos e conteúdos sobre games no Meu Blog de Jogos. Explore a galeria e participe das conversas.">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="Novidades, vídeos e ideias sobre games em um blog feito para jogar, descobrir e compartilhar experiências.">
   <meta name="theme-color" content="#07111f">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Meu Blog de Jogos">
-  <meta property="og:description" content="Novidades, vídeos e conteúdos sobre games para quem gosta de jogar e compartilhar experiências.">
-  <title>Meu Blog de Jogos | Novidades e conteúdo sobre games</title>
+  <meta property="og:description" content="Novidades, vídeos e ideias sobre games.">
+  <title>Meu Blog de Jogos | Novidades e conteúdo gamer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/jpeg" href="IMAGEMS/Homer-Simpson-segurando-uma-rosquinha-rosa.jpg">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Meu Blog de Jogos",
-      "description": "Novidades, vídeos e conteúdos sobre games.",
+      "description": "Novidades, vídeos e ideias sobre games.",
       "inLanguage": "pt-BR"
     }
   </script>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
-  <link rel="icon" type="image/png" href="IMAGEMS/Homer-Simpson-segurando-uma-rosquinha-rosa.jpg">
-
 </head>
 <body>
-  <header>
-    <h1>Meu Blog de Jogos</h1>
-    <h2>---_❤︎_---</h2>
-    <nav>
-      <ul>
-        <li><a href="index.html">Início</a></li>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="index.html" aria-label="Meu Blog de Jogos - início">
+        <span class="brand-mark" aria-hidden="true">MB</span>
+        <span>Blog de Jogos</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Início</a></li>
         <li><a href="sobre.html">Sobre</a></li>
         <li><a href="contato.html">Contato</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section id="inicio">
-      <h2>Bem-vindo ao universo dos games</h2>
-      <p>Encontre novidades, vídeos e conteúdos para acompanhar o mundo dos games, descobrir novos títulos e compartilhar sua experiência com outros jogadores.</p>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Conteúdo gamer independente</p>
+        <h1 id="hero-title">Cada partida conta uma história.</h1>
+        <p>Descubra ideias, acompanhe vídeos e encontre inspiração para seu próximo jogo favorito.</p>
+        <div class="hero-actions">
+          <a class="button" href="#galeria">Explorar conteúdo</a>
+          <a class="button secondary" href="sobre.html">Conhecer o blog</a>
+        </div>
+      </div>
+      <div class="hero-media" role="img" aria-label="Ambiente de videogames"></div>
     </section>
 
-    <section id="catalogo">
-      <h2>Galeria</h2>
-      <div class="carrossel">
+    <section class="content-grid" aria-label="Destaques">
+      <article class="card">
+        <span class="card-icon" aria-hidden="true">01</span>
+        <h2>Descobertas</h2>
+        <p>Ideias para ampliar sua biblioteca e encontrar títulos diferentes.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon" aria-hidden="true">02</span>
+        <h2>Vídeos</h2>
+        <p>Destaques em vídeo para você ver a ação antes de jogar.</p>
+      </article>
+      <article class="card">
+        <span class="card-icon" aria-hidden="true">03</span>
+        <h2>Comunidade</h2>
+        <p>Compartilhe opiniões e participe das conversas sobre games.</p>
+      </article>
+    </section>
+
+    <section class="gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">Em destaque</h2>
+        <p>Um pouco da atmosfera do nosso universo.</p>
+      </div>
+      <div class="carrossel" aria-roledescription="carrossel">
         <div class="carrossel-item active">
-          <img src="IMAGEMS/game-zone.jpg" alt="Ambiente inspirado em games com videogame e acessórios">
+          <img src="IMAGEMS/game-zone.jpg" alt="Ambiente inspirado em games com videogame e acessórios" loading="eager">
         </div>
         <div class="carrossel-item">
-          <video controls aria-label="Vídeo sobre jogos">
+          <video controls preload="metadata" aria-label="Vídeo sobre jogos">
             <source src="IMAGEMS/Video-Games.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo HTML5.
           </video>
         </div>
         <div class="carrossel-item">
-          <video controls aria-label="Vídeo de gameplay">
+          <video controls preload="metadata" aria-label="Vídeo de gameplay">
             <source src="IMAGEMS/Video1.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo HTML5.
           </video>
         </div>
       </div>
       <div class="carrossel-controles" aria-label="Controles do carrossel">
-        <button id="prevBtn" type="button" aria-label="Mostrar item anterior">Anterior</button>
-        <button id="nextBtn" type="button" aria-label="Mostrar próximo item">Próximo</button>
+        <button id="prevBtn" type="button" aria-label="Mostrar item anterior">← Anterior</button>
+        <button id="nextBtn" type="button" aria-label="Mostrar próximo item">Próximo →</button>
       </div>
     </section>
 
-    <section id="sobre">
-      <h2>Sobre o blog</h2>
-      <p>O Meu Blog de Jogos reúne conteúdo para quem gosta de videogames, acompanham lançamentos e quer trocar ideias sobre experiências, personagens e tendências do setor.</p>
-    </section>
-
-    <section id="contato">
-      <h2>Contato</h2>
-      <p>Quer sugerir um tema, compartilhar uma indicação ou enviar uma dúvida? Use os comentários abaixo para participar da conversa.</p>
-    </section>
-
-    <article>
+    <article class="article-card">
+      <div class="article-meta"><span>GUIA</span><span>•</span><span>4 min de leitura</span></div>
       <h2>Como escolher seu próximo jogo</h2>
-      <p>Antes de escolher um novo jogo, considere seu estilo favorito, o tempo disponível para jogar, o gênero desejado e as recomendações da comunidade. Experimente conteúdos e vídeos para entender melhor a proposta antes de começar.</p>
-      <button class="like-btn" type="button">Curtir</button> <span class="likes-count">0</span>
+      <p>Antes de decidir, considere seu estilo favorito, o tempo disponível, o gênero desejado e as recomendações da comunidade. Veja uma demonstração, confira o ritmo da experiência e escolha algo que combine com o seu momento.</p>
+      <div class="like-row">
+        <button class="like-btn" type="button" aria-pressed="false">♡ Curtir</button>
+        <span class="likes-count" aria-live="polite">0</span>
+      </div>
       <form class="comentarios">
         <label class="visually-hidden" for="commentInput">Seu comentário</label>
         <input id="commentInput" type="text" class="comentario-input" placeholder="Deixe seu comentário..." maxlength="1000" required>
         <button class="comentar-btn" type="submit">Comentar</button>
         <p class="comentarios-status" role="status" aria-live="polite"></p>
-        <ul class="lista-comentarios"></ul>
+        <ul class="lista-comentarios" aria-label="Comentários"></ul>
       </form>
     </article>
-
   </main>
 
   <footer>

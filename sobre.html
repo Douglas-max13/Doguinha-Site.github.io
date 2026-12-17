@@ -3,27 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre</title>
+  <meta name="description" content="Conheça a proposta do Meu Blog de Jogos e o universo de conteúdo criado para a comunidade gamer.">
+  <title>Sobre | Meu Blog de Jogos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="IMAGEMS/Bangela.jpg">
+  <link rel="icon" type="image/jpeg" href="IMAGEMS/Bangela.jpg">
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="index.html" aria-label="Meu Blog de Jogos - início">
+        <span class="brand-mark" aria-hidden="true">MB</span>
+        <span>Blog de Jogos</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">☰</button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Início</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="sobre.html" aria-current="page">Sobre</a></li>
         <li><a href="contato.html">Contato</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <main class="pagina-sobre">
-    <h1>Sobre o projeto</h1>
-    <p>Aqui vai o texto da página Sobre.</p>
+  <main id="conteudo">
+    <section class="page-hero">
+      <p class="eyebrow">Sobre o projeto</p>
+      <h1>Games ficam melhores quando são compartilhados.</h1>
+      <p>Este espaço nasceu para reunir descobertas, vídeos e conversas sobre experiências que fazem parte da cultura gamer.</p>
+    </section>
+
+    <section class="about-grid">
+      <div>
+        <h2>Nossa proposta</h2>
+        <p>Queremos criar uma página direta, agradável e fácil de navegar para quem gosta de videogames. Aqui, o foco está em descobrir novos títulos, conhecer personagens marcantes e compartilhar opiniões.</p>
+      </div>
+      <div>
+        <h2>O que você encontra</h2>
+        <ul class="feature-list">
+          <li>Conteúdo visual sobre games e personagens</li>
+          <li>Vídeos de destaque em uma galeria simples</li>
+          <li>Guias rápidos para escolher sua próxima aventura</li>
+          <li>Espaço para curtidas e comentários</li>
+        </ul>
+      </div>
+    </section>
   </main>
 
+  <footer>
+    <p>&copy; 2026 Meu Blog de Jogos. Todos os direitos reservados.</p>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

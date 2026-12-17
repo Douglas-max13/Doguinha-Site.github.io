@@ -3,27 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>contato</title>
+  <meta name="description" content="Envie uma sugestão ou uma mensagem para o Meu Blog de Jogos.">
+  <title>Contato | Meu Blog de Jogos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="IMAGEMS/Personagem-Bill-Cipher-de-Gravity-Falls.jpg">
+  <link rel="icon" type="image/jpeg" href="IMAGEMS/Personagem-Bill-Cipher-de-Gravity-Falls.jpg">
 </head>
 <body>
-  <header>
-    <nav>
-      <ul>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="brand" href="index.html" aria-label="Meu Blog de Jogos - início">
+        <span class="brand-mark" aria-hidden="true">MB</span>
+        <span>Blog de Jogos</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">☰</button>
+      <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Início</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contato.html">Contato</a></li>
+        <li><a href="contato.html" aria-current="page">Contato</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <main class="pagina-contato">
-    <h1>como nos contata</h1>
-    <p>Aqui vai o texto da página Contato.</p>
+  <main id="conteudo">
+    <section class="page-hero">
+      <p class="eyebrow">Contato</p>
+      <h1>Vamos conversar sobre games.</h1>
+      <p>Envie uma sugestão de tema, uma indicação ou uma mensagem para a comunidade.</p>
+    </section>
+
+    <section class="contact-grid">
+      <div>
+        <h2>Como participar</h2>
+        <ul class="contact-list">
+          <li>Sugira um jogo ou personagem para o próximo destaque</li>
+          <li>Compartilhe uma dica útil para outros jogadores</li>
+          <li>Envie uma correção ou melhoria para o conteúdo</li>
+        </ul>
+      </div>
+      <form id="contact-form">
+        <label for="contact-name">Nome</label>
+        <input class="form-control" id="contact-name" name="name" type="text" maxlength="80" required>
+        <label for="contact-message">Mensagem</label>
+        <textarea class="form-control" id="contact-message" name="message" rows="5" maxlength="1000" required></textarea>
+        <button class="button" type="submit">Preparar mensagem</button>
+        <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
   </main>
 
+  <footer>
+    <p>&copy; 2026 Meu Blog de Jogos. Todos os direitos reservados.</p>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
