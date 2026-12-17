@@ -302,15 +302,21 @@ main {
 
 .carrossel {
   position: relative;
-  min-height: clamp(16rem, 48vw, 34rem);
+  width: 100%;
+  height: clamp(22rem, 42vw, 32rem);
   overflow: hidden;
   border-radius: 0.85rem;
-  background: #050b14;
+  background:
+    radial-gradient(circle at center, rgba(103, 232, 249, 0.07), transparent 55%),
+    #050b14;
 }
 
 .carrossel-item {
   display: none;
-  height: clamp(16rem, 48vw, 34rem);
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
 .carrossel-item.active {
@@ -318,11 +324,32 @@ main {
   place-items: center;
 }
 
+.carrossel-item:first-child.active {
+  background:
+    linear-gradient(rgba(5, 11, 20, 0.28), rgba(5, 11, 20, 0.28)),
+    url("IMAGEMS/game-zone.jpg") center/cover no-repeat;
+}
+
 .carrossel img,
 .carrossel video {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  max-width: 100%;
+  margin: auto;
   object-fit: contain;
+  object-position: center;
+}
+
+.carrossel img {
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.38));
+}
+
+.carrossel video {
+  width: 100%;
+  max-height: 100%;
+  padding: 0;
 }
 
 .carrossel-controles {
@@ -623,6 +650,10 @@ button:disabled {
   .section-heading {
     align-items: start;
     flex-direction: column;
+  }
+
+  .carrossel {
+    height: clamp(14rem, 58vw, 20rem);
   }
 
   .comentarios {
